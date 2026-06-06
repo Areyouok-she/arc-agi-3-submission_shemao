@@ -1,0 +1,240 @@
+{
+  "scorecard_id": "295f7828-bff6-4d59-af39-a423b61f6863",
+  "scorecard_url": "https://three.arcprize.org/scorecards/295f7828-bff6-4d59-af39-a423b61f6863",
+  "score": 0.14285714285714285,
+  "elapsed_sec": 239.7,
+  "games_played": 25,
+  "games_won": 0,
+  "total_actions": 373,
+  "tags": [
+    "submission",
+    "hybrid-exploit"
+  ],
+  "results": [
+    {
+      "game": "ft09",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 8.13
+    },
+    {
+      "game": "vc33",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 10.35
+    },
+    {
+      "game": "sk48",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 10.33
+    },
+    {
+      "game": "bp35",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 13.19
+    },
+    {
+      "game": "wa30",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 9.11
+    },
+    {
+      "game": "lf52",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 11.24
+    },
+    {
+      "game": "dc22",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 9.69
+    },
+    {
+      "game": "tu93",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 10.15
+    },
+    {
+      "game": "lp85",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 9.65
+    },
+    {
+      "game": "ar25",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 11.74
+    },
+    {
+      "game": "cn04",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 8.51
+    },
+    {
+      "game": "cd82",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 9.53
+    },
+    {
+      "game": "tr87",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 6.67
+    },
+    {
+      "game": "re86",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 7.43
+    },
+    {
+      "game": "m0r0",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 7.33
+    },
+    {
+      "game": "s5i5",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 6.72
+    },
+    {
+      "game": "ka59",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 9.34
+    },
+    {
+      "game": "sp80",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 10.16
+    },
+    {
+      "game": "sc25",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 11.0
+    },
+    {
+      "game": "su15",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 9.41
+    },
+    {
+      "game": "g50t",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 11.71
+    },
+    {
+      "game": "tn36",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 7.7
+    },
+    {
+      "game": "r11l",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 9.7
+    },
+    {
+      "game": "sb26",
+      "actions": 15,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 10.18
+    },
+    {
+      "game": "ls20",
+      "actions": 13,
+      "levels": 1,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "elapsed_sec": 10.3
+    }
+  ]
+}
