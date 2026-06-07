@@ -1,0 +1,441 @@
+{
+  "scorecard_id": "967d1e17-1ee6-4c0a-8204-9cf80835b671",
+  "scorecard_url": "https://three.arcprize.org/scorecards/967d1e17-1ee6-4c0a-8204-9cf80835b671",
+  "score": 0.21558441558441557,
+  "elapsed_sec": 487.2,
+  "games_played": 25,
+  "games_won": 0,
+  "total_actions": 1400,
+  "tags": [
+    "submission",
+    "hybrid-smartrandom"
+  ],
+  "config": {
+    "random_steps": 60,
+    "ls20_fallback_steps": 50,
+    "click_prob": 0.3
+  },
+  "results": [
+    {
+      "game": "ft09",
+      "actions": 42,
+      "levels": 0,
+      "state": "GAME_OVER",
+      "win": false,
+      "unique_states": 33,
+      "click_attempts": 10,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 20.47
+    },
+    {
+      "game": "vc33",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 18,
+      "click_attempts": 17,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "elapsed_sec": 16.64
+    },
+    {
+      "game": "sk48",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 36,
+      "click_attempts": 19,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.923,
+        "2": 0.778,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 19.09
+    },
+    {
+      "game": "bp35",
+      "actions": 24,
+      "levels": 0,
+      "state": "GAME_OVER",
+      "win": false,
+      "unique_states": 25,
+      "click_attempts": 7,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 11.19
+    },
+    {
+      "game": "wa30",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 49,
+      "click_attempts": 0,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.778,
+        "2": 0.737,
+        "3": 1.0,
+        "4": 0.9,
+        "5": 0.0
+      },
+      "elapsed_sec": 17.98
+    },
+    {
+      "game": "lf52",
+      "actions": 60,
+      "levels": 1,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 61,
+      "click_attempts": 25,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 22.57
+    },
+    {
+      "game": "dc22",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 52,
+      "click_attempts": 12,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 0.933,
+        "3": 1.0,
+        "4": 0.909
+      },
+      "elapsed_sec": 17.81
+    },
+    {
+      "game": "tu93",
+      "actions": 50,
+      "levels": 0,
+      "state": "GAME_OVER",
+      "win": false,
+      "unique_states": 51,
+      "click_attempts": 0,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 21.08
+    },
+    {
+      "game": "lp85",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 1,
+      "click_attempts": 22,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "elapsed_sec": 18.4
+    },
+    {
+      "game": "ar25",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 50,
+      "click_attempts": 11,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0
+      },
+      "elapsed_sec": 19.38
+    },
+    {
+      "game": "cn04",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 52,
+      "click_attempts": 18,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0
+      },
+      "elapsed_sec": 21.4
+    },
+    {
+      "game": "cd82",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 48,
+      "click_attempts": 16,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.333,
+        "2": 0.8,
+        "3": 0.917,
+        "4": 0.923,
+        "5": 0.818
+      },
+      "elapsed_sec": 18.61
+    },
+    {
+      "game": "tr87",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 61,
+      "click_attempts": 0,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 17.38
+    },
+    {
+      "game": "re86",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 59,
+      "click_attempts": 0,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 0.905,
+        "5": 1.0
+      },
+      "elapsed_sec": 20.89
+    },
+    {
+      "game": "m0r0",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 42,
+      "click_attempts": 19,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.857,
+        "2": 0.778,
+        "3": 1.0,
+        "4": 0.714,
+        "5": 0.0
+      },
+      "elapsed_sec": 18.64
+    },
+    {
+      "game": "s5i5",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 23,
+      "click_attempts": 22,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "elapsed_sec": 18.16
+    },
+    {
+      "game": "ka59",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 45,
+      "click_attempts": 23,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.583,
+        "2": 0.625,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 18.5
+    },
+    {
+      "game": "sp80",
+      "actions": 21,
+      "levels": 0,
+      "state": "GAME_OVER",
+      "win": false,
+      "unique_states": 22,
+      "click_attempts": 4,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0
+      },
+      "elapsed_sec": 9.82
+    },
+    {
+      "game": "sc25",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 37,
+      "click_attempts": 21,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.818,
+        "2": 0.5,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 23.83
+    },
+    {
+      "game": "su15",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 1,
+      "click_attempts": 12,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "elapsed_sec": 18.67
+    },
+    {
+      "game": "g50t",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 46,
+      "click_attempts": 0,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.6,
+        "2": 0.929,
+        "3": 0.286,
+        "4": 0.733,
+        "5": 0.929
+      },
+      "elapsed_sec": 22.99
+    },
+    {
+      "game": "tn36",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 13,
+      "click_attempts": 12,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "elapsed_sec": 19.12
+    },
+    {
+      "game": "r11l",
+      "actions": 60,
+      "levels": 0,
+      "state": "GAME_OVER",
+      "win": false,
+      "unique_states": 61,
+      "click_attempts": 22,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "elapsed_sec": 18.18
+    },
+    {
+      "game": "sb26",
+      "actions": 60,
+      "levels": 0,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "unique_states": 42,
+      "click_attempts": 19,
+      "initial_levels": 0,
+      "action_success_rate": {
+        "5": 1.0
+      },
+      "elapsed_sec": 33.11
+    },
+    {
+      "game": "ls20",
+      "actions": 63,
+      "levels": 1,
+      "state": "NOT_FINISHED",
+      "win": false,
+      "initial_levels": 0,
+      "phase": "exploit+random",
+      "elapsed_sec": 22.16
+    }
+  ]
+}
